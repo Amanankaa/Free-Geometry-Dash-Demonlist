@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Source GD DemonList</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <!-- SECTION FOR THE LOGO IMAGE AND TEXT -->
+        <section id="logo">
+
+            <img src="../img/placeholder.gif">
+            <h1><strong>The FDL</strong></h1>
+        
+        </section>
+
+        <!-- SECTION FOR THE NAVIGATION BUTTONS -->
+        <section id="nav">
+
+            <a href="demonlist.html" class="nav-button" id="demonlist-button">DemonList</a>
+            <a href="legacy.html" class="nav-button" id="legacy-button">Legacy</a>
+            <a href="stats-viewer.html" class="nav-button" id="stats-viewer-button">Stats Viewer</a>
+            <a href="mod.html" class="nav-button" id="mod-button">Mod</a>
+       
+        </section>
+    </header>
+
+    <!-- MAIN SECTION OF THE WEB PAGE -->
+    <section id="main-section">
+
+        <!-- PASSWORD INPUT -->
+        <div id="password-div">
+
+            <input type="text" name="password-input" placeholder="Insert the password" class="base-text-input" id="password-input">
+            <div class="base-button" id="confirm-password-button">
+                <label>Confirm</label>
+            </div>
+
+        </div>
+
+        <!-- ADDING OPTIONS -->
+        <div id="add-options-div">
+
+            <!-- ADD NEW LEVEL BUTTON -->
+            <div class="add-options" id="new-level-div">
+                <label>New Level</label>
+            </div>
+
+            <!-- ADD NEW PLAYER BUTTON -->
+            <div class="add-options" id="new-player-div">
+                <label>New Player</label>
+            </div>
+            
+            <!-- ADD NEW RECORD BUTTON -->
+            <div class="add-options" id="new-record-div">
+                <label>New Record</label>
+            </div>
+
+        </div>
+
+        <!-- FORM FOR NEW LEVEL -->
+        <div class="base-form" id="new-level-form">
+
+            <!-- TEXT INPUT FOR LEVEL NAME -->
+            <h2>Level Name:</h2>
+            <input type="text" name="level-name-input" class="base-text-input" id="level-name-input">
+            
+            <!-- TEXT INPUT FOR CREATOR NAME -->
+            <h2>Creator:</h2>
+            <input type="text" name="creator-input" class="base-text-input" id="creator-input">
+
+            <!-- TEXT INPUT FOR VIDEO LINK -->
+            <h2>Video Link:</h2>
+            <input type="text" name="video-link-input" class="base-text-input" id="video-link-input">
+            
+            <!-- COMBO SELECTION FOR POSITION -->
+            <h2>Position (Harder than):</h2>
+            <select name="position-select" class="base-combobox" id="position-select">
+                <option value="top1">Top 1</option>
+                <option value="top2">Top 2</option>
+                <option value="top3">Top 3</option>
+            </select>
+
+            <div class="base-button" id="add-level-button">
+                <label>Add</label>
+            </div>
+        </div>
+
+        <!-- FORM FOR NEW PLAYER -->
+        <div class="base-form" id="new-player-form">
+
+            <!-- TEXT INPUT FOR PLAYER NAME -->
+            <h2>Player Name:</h2>
+            <input type="text" name="player-name-input" class="base-text-input" id="player-name-input">
+
+            <div class="base-button" id="add-player-button">
+                <label>Add</label>
+            </div>
+        </div>
+
+        <!-- FORM FOR NEW RECORD -->
+        <div class="base-form" id="new-record-form">
+
+            <!-- COMBO SELECTION FOR LEVEL -->
+            <h2>Level:</h2>
+            <select name="level-select" class="base-combobox" id="level-select">
+                <option value="top1">Top 1</option>
+                <option value="top2">Top 2</option>
+                <option value="top3">Top 3</option>
+            </select>
+
+            <!-- COMBO SELECTION FOR PLAYER -->
+            <h2>Player:</h2>
+            <select name="player-select" class="base-combobox" id="player-select">
+                <option value="player1">Player 1</option>
+                <option value="player2">Player 2</option>
+                <option value="player3">Player 3</option>
+            </select>
+
+            <!-- NUMBER INPUT FOR ATTEMPT COUNT -->
+            <h2>Attempts:</h2>
+            <input type="number" min=1 name="attempt-input" class="base-number-input" id="attempt-input">
+            
+            <!-- NUMBER INPUT FOR WORST FAIL -->
+            <h2>Worst Fail:</h2>
+            <input type="number" min=0 max=99 name="worst-fail-input" class="base-number-input" id="worst-fail-input">
+
+            <!-- TEXT INPUT FOR VIDEO LINK -->
+            <h2>Video Link:</h2>
+            <input type="text" name="video-link-input" class="base-text-input" id="video-link-input">
+
+            <!-- NUMBER INPUT FOR ENJOYMENT -->
+            <h2>Enjoyment:</h2>
+            <input type="number" min=0 max=100 name="enjoyment-input" class="base-number-input" id="enjoyment-input">
+
+            <div class="base-button" id="add-record-button">
+                <label>Add</label>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Created by YOUR_NAME using the Open Source Geometry Dash DemonList Project by Amananka </p>
+    </footer>
+</body>
+</html>
